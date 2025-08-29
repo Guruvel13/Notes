@@ -1,0 +1,42 @@
+
+.note-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: #f8faff;
+  border-radius: 16px;
+  box-shadow: 0 4px 18px rgba(60, 80, 180, 0.10);
+  padding: 28px 22px;
+  margin-bottom: 0;
+  border: 1px solid #dbe2ff;
+}
+
+
+.note-form input,
+.note-form textarea {
+  padding: 12px;
+  border: 1px solid #bfcfff;
+  border-radius: 10px;
+  font-size: 1rem;
+  background: #fff;
+  transition: border 0.2s;
+}
+
+
+.note-form button {
+  padding: 12px 28px;
+  background: linear-gradient(90deg, #4f6cff 80%, #7f9cff 100%);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(60, 80, 180, 0.08);
+  transition: background 0.2s, color 0.2s;
+}
+
+.note-form button:hover {
+  background: #fff;
+  color: #4f6cff;
+}
